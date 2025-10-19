@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calculadora IMC</title>
+        <script src="imc.js"></script>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!--Cabeçalho -->
+        <header>
+                <h1>Bem-Vindo a Calculadora de IMC</h1>
+                <p>Digite seu peso e sua altura</p>
+                <!-- Navegação -->
+            </header>
+    <main>
+        <section>     
+            <label for="peso">Peso(Kg):</label>
+            <input type="number" id="peso">
+
+
+            <label for="altura">Altura(m):</label>
+            <input type="number" id="altura">
+
+            <p id="resultado"></p>
+            <p id="classificacao"></p>
+            <img id="imagem"     src="imagemImc.PNG" height="40%" width="25%" alt="IMC"/>
+            <button onclick="calcularIMC()">Calcular IMC</button>
+        </section> 
+    </main>
+    </body>
+    </html>
